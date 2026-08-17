@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T10:27:00Z",
+  "_captured_run_id": "r_9d64e9da33aa425fa14f3a12d1db125b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote newdaily_transf (82 rows, 38 columns).",
+    "NOTE: PROC REG data=newdaily_transf",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

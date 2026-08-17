@@ -1,0 +1,47 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: cube_casual                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  11       462.96401     42.08764     40.83    <.0001
+Error                  70        72.15198      1.03074                    
+Corrected Total        81       535.11599                                 
+
+Root MSE           1.01525    R-Square            0.8652
+Dependent Mean       8.77926    Adj R-Sq            0.8440
+Coeff Var         11.56424
+
+                       Parameter Estimates                        
+
+Variable          DF  Estimate  Standard Error   t Value  Pr > |t|
+----------  --------  --------  --------------  --------  --------
+Intercept          1   9.86316         0.93283     10.57    <.0001
+atemp              1  10.08961         1.02819      9.81    <.0001
+workingday         1  -3.39073         0.32323    -10.49    <.0001
+hum                1  -4.11045         0.85627     -4.80    <.0001
+Winter             1  -1.46980         0.33448     -4.39    <.0001
+yr                 1   0.88195         0.22943      3.84    0.0003
+Sunday             1  -1.19993         0.43283     -2.77    0.0071
+Friday             1   0.94117         0.34525      2.73    0.0081
+March              1   1.60499         0.47877      3.35    0.0013
+windspeed          1  -5.03993         1.54740     -3.26    0.0017
+July               1  -0.96826         0.45300     -2.14    0.0361
+August             1   0.87894         0.46172      1.90    0.0611
+
+             Summary of Stepwise Selection              
+
+    Step  Variable Entered/Removed  Variable      Pr > F
+--------  ------------------------  ----------  --------
+       1  Entered                   atemp         <.0001
+       2  Entered                   workingday    <.0001
+       3  Entered                   hum           0.0018
+       4  Entered                   winter        0.0046
+       5  Entered                   yr            0.0050
+       6  Entered                   sunday        0.0063
+       7  Entered                   friday        0.0069
+       8  Entered                   march         0.0140
+       9  Entered                   windspeed     0.0026
+      10  Entered                   july          0.0198
+      11  Entered                   august        0.0611
+

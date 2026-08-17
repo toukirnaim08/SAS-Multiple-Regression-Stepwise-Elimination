@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_simple",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "The author's simple linear regression of cube_casual on atemp (comment '2 b' block), including PROC SGSCATTER, PROC REG diagnostics plots, the residual OUTPUT dataset, and a second PROC REG with the CLB confidence-limits option. Unmodified except for the shared daily.sas7bdat -> WORK.daily source swap."
+}

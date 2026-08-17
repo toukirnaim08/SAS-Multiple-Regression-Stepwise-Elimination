@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T10:29:00Z",
+  "_captured_run_id": "r_9cc32148436743509baf079c34ac90f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SGPLOT data=daily_transf",
+    "NOTE: FORMAT workingdayf defined (2 ranges).",
+    "NOTE: FORMAT yrf defined (2 ranges)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,63 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: cube_casual                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4       303.68379     75.92095     25.26    <.0001
+Error                  77       231.43220      3.00561                    
+Corrected Total        81       535.11599                                 
+
+Root MSE           1.73367    R-Square            0.5675
+Dependent Mean       8.77926    Adj R-Sq            0.5450
+Coeff Var         19.74734
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   5.21912         1.24716      4.18    <.0001
+atemp             1   1.44544         3.99735      0.36    0.7186
+temp              1   9.75437         3.50231      2.79    0.0067
+hum               1  -2.61878         1.40779     -1.86    0.0667
+windspeed         1  -1.38765         2.44988     -0.57    0.5728
+
+            Selection Method: R-Square Selection             
+
+Number in Model  R-Square  Adj R-Sq  Variables in Model      
+---------------  --------  --------  ------------------------
+              4    0.5675    0.5450  atemp temp hum windspeed
+              3    0.5668    0.5501  temp hum windspeed      
+              3    0.5657    0.5490  atemp temp hum          
+              2    0.5646    0.5536  temp hum                
+              3    0.5481    0.5307  atemp temp windspeed    
+              2    0.5479    0.5365  temp windspeed          
+              2    0.5477    0.5362  atemp temp              
+              1    0.5474    0.5418  temp                    
+              1    0.4992    0.4930  atemp                   
+              1    0.0176    0.0053  windspeed               
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: cube_casual                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4       303.68379     75.92095     25.26    <.0001
+Error                  77       231.43220      3.00561                    
+Corrected Total        81       535.11599                                 
+
+Root MSE           1.73367    R-Square            0.5675
+Dependent Mean       8.77926    Adj R-Sq            0.5450
+Coeff Var         19.74734
+
+                                      Parameter Estimates                                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept         1   5.21912         1.24716      4.18    <.0001          .                   .
+atemp             1   1.44544         3.99735      0.36    0.7186    0.09781            10.22364
+temp              1   9.75437         3.50231      2.79    0.0067    0.09963            10.03756
+hum               1  -2.61878         1.40779     -1.86    0.0667    0.95277             1.04957
+windspeed         1  -1.38765         2.44988     -0.57    0.5728    0.92791             1.07769
+
