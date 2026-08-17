@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_reg_stepwise",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "The author's season/weekday/month dummy-variable encoding and the PROC REG SELECTION=STEPWISE call over the full covariate set (comment '2 d' block) -- this is the stepwise elimination the repo is named for. Unmodified except for the shared daily.sas7bdat -> WORK.daily source swap. Produced an 11-variable final model with a full step-by-step entry table."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_transform_univariate",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "The author's log/sqrt/cube-root transform of casual (comment '1 a' block), the four comparative PROC MEANS calls, and the PROC UNIVARIATE normal/histogram/qqplot block, unmodified except for the daily.sas7bdat -> WORK.daily source swap shared with t001. Exercises DATA step math functions, PROC MEANS with maxdec, and PROC UNIVARIATE ODS graphics (histogram + qqplot SVGs)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_casual",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "Opening PROC MEANS block (lines 1-3) on the raw casual variable, unmodified from the author's script. mydata.daily (external libname) replaced with a WORK.daily DATA step built from an 82-row stratified sample of the repo's own daily.sas7bdat, covering all four seasons, both years, and all seven weekdays. The DATA step lives in script.sas (not autoexec.sas) so this bundle's script.sas is runnable standalone via /v1/quick -- it's the PR body's copy-pasteable example."
+}

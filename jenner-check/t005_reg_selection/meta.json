@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_reg_selection",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "The author's best-subsets selection block (comment '2 c'): PROC REG SELECTION=RSQUARE ADJRSQ CP BEST=3, plus a VIF collinearity check, unmodified. Exercises PROC REG's model-selection reporting, the heart of this repo's regression/stepwise-elimination theme."
+}

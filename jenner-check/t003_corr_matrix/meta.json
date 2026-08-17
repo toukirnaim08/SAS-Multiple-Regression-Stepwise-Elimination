@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_corr_matrix",
+  "source_file": "MultipleRegression.sas",
+  "source_blob_sha": "3a288148b02b12d6482ac1261308faf3ec326832",
+  "source_commit": "3085eaf08e8c660cd14592b2e43b306b6d268db6",
+  "notes": "The author's correlation matrix (comment '2 a' block): PROC CORR FISHER SPEARMAN with a scatter-plot matrix, unmodified except for the shared daily.sas7bdat -> WORK.daily source swap. Runs clean (status ok, exit 0); Simple Statistics and Spearman tables print correctly. Exercising this exact statement surfaced a Jenner engine gap (missing default Pearson table + missing Fisher z-transform output) filed upstream as a regression test -- expected.json pins the engine's current, reproducible output."
+}

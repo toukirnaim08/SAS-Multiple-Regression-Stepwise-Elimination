@@ -1,0 +1,38 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA daily
+
+NOTE: Processing inline DATALINES (82 lines)
+
+NOTE: Read 82 rows from DATALINES.
+NOTE: Wrote daily (82 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA daily_transf
+
+
+NOTE: Read 82 rows from daily.
+NOTE: Wrote daily_transf (82 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGSCATTER data=daily_transf
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg
+NOTE: PROC REG data=daily_transf
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Output dataset residual_cube_casual written.
+NOTE: PROC REG data=daily_transf
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.

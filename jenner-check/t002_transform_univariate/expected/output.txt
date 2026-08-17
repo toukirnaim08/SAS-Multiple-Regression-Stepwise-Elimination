@@ -1,0 +1,323 @@
+                                                  The MEANS Procedure
+
+ Variable        N           Mean     Std Dev     Minimum     Maximum    Skewness    Kurtosis   Lower Quartile      Median   Upper Quartile
+ ------------------------------------------------------------------------------------------------------------------------------------------
+ casual         82         850.20      696.24       38.00     3410.00        1.54        2.82           318.00      754.00          1058.00
+ ------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable          N        Mean     Std Dev     Minimum     Maximum    Skewness    Kurtosis   Lower Quartile      Median   Upper Quartile
+ -----------------------------------------------------------------------------------------------------------------------------------------
+ log_casual       82        6.38        0.96        3.64        8.13       -0.68        0.26             5.76        6.63             6.96
+ -----------------------------------------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           N        Mean     Std Dev     Minimum     Maximum    Skewness    Kurtosis   Lower Quartile      Median   Upper Quartile
+ ------------------------------------------------------------------------------------------------------------------------------------------
+ sqrt_casual       82       26.85       11.45        6.16       58.40        0.47        0.04            17.83       27.46            32.53
+ ------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           N           Mean     Std Dev     Minimum     Maximum    Skewness    Kurtosis   Lower Quartile      Median   Upper Quartile
+ ---------------------------------------------------------------------------------------------------------------------------------------------
+ cube_casual       82         8.7793      2.5703      3.3620     15.0517      0.1011     -0.2950           6.8256      9.1017          10.1897
+ ---------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  casual
+
+                                                        Moments
+
+N                                 82    Sum Weights                       82
+Mean                      850.195122    Sum Observations        69716.000000
+Std Deviation             696.236806    Variance               484745.689852
+Skewness                    1.535499    Kurtosis                    2.822360
+Uncorrected SS        98536604.000000    Corrected SS          39264400.878049
+Coeff Variation            81.891414    Std Error Mean             76.886493
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      850.195122  Std Deviation     696.236806
+Median    754.000000  Variance       484745.689852
+Mode      140.000000  Range            3372.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min        38.000000
+1%            38.000000
+5%           103.000000
+10%          145.000000
+25% Q1       318.000000
+50% Median   754.000000
+75% Q3      1058.000000
+90%         1612.000000
+95%         2512.000000
+99%         3410.000000
+100% Max    3410.000000
+
+           Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs        Value       Obs
+----------  --------  -----------  --------
+ 38.000000         4  2512.000000        71
+ 41.000000         2  2551.000000        61
+ 78.000000         3  2557.000000        58
+100.000000         7  3155.000000        50
+103.000000        41  3410.000000        57
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.864910469  0.000000409
+Kolmogorov-Smirnov  0.138770301  0.077070924
+Anderson-Darling    2.646425826    0.0001
+Cramer-von Mises    0.378882241  0.081998739
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   11.0578    Pr > |t|    <.0001
+                                    Sign           M        41    Pr >= |M|   <.0001
+                                    Signed Rank    S    1701.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  log_casual
+
+                                                        Moments
+
+N                                 82    Sum Weights                       82
+Mean                        6.376438    Sum Observations          522.867916
+Std Deviation               0.957969    Variance                    0.917705
+Skewness                   -0.680369    Kurtosis                    0.264150
+Uncorrected SS           3408.368968    Corrected SS               74.334115
+Coeff Variation            15.023580    Std Error Mean              0.105790
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.376438  Std Deviation  0.957969
+Median    6.625391  Variance       0.917705
+Mode      4.941642  Range          4.496881
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      3.637586
+1%          3.637586
+5%          4.634729
+10%         4.976734
+25% Q1      5.762051
+50% Median  6.625391
+75% Q3      6.964136
+90%         7.385231
+95%         7.828835
+99%         8.134468
+100% Max    8.134468
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+3.637586         4  7.828835        71
+3.713572         2  7.844241        61
+4.356709         3  7.846590        58
+4.605170         7  8.056744        50
+4.634729        41  8.134468        57
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.961528326  0.014811504
+Kolmogorov-Smirnov  0.119346319  0.178293782
+Anderson-Darling    1.033803746      0.01
+Cramer-von Mises    0.193550686  0.280633695
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  60.27448    Pr > |t|    <.0001
+                                    Sign           M        41    Pr >= |M|   <.0001
+                                    Signed Rank    S    1701.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  sqrt_casual
+
+                                                        Moments
+
+N                                 82    Sum Weights                       82
+Mean                       26.846698    Sum Observations         2201.429211
+Std Deviation              11.447624    Variance                  131.048093
+Skewness                    0.467810    Kurtosis                    0.044418
+Uncorrected SS          69716.000000    Corrected SS            10614.895493
+Coeff Variation            42.640715    Std Error Mean              1.264179
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      26.846698  Std Deviation   11.447624
+Median    27.459054  Variance       131.048093
+Mode      11.832160  Range           52.230791
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       6.164414
+1%           6.164414
+5%          10.148892
+10%         12.041595
+25% Q1      17.832555
+50% Median  27.459054
+75% Q3      32.526912
+90%         40.149720
+95%         50.119856
+99%         58.395205
+100% Max    58.395205
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 6.164414         4  50.119856        71
+ 6.403124         2  50.507425        61
+ 8.831761         3  50.566788        58
+10.000000         7  56.169387        50
+10.148892        41  58.395205        57
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.97393511  0.093276143
+Kolmogorov-Smirnov  0.080560333  0.632181263
+Anderson-Darling    0.487139143      0.15
+Cramer-von Mises    0.061696114  0.804683235
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.23648    Pr > |t|    <.0001
+                                    Sign           M        41    Pr >= |M|   <.0001
+                                    Signed Rank    S    1701.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  cube_casual
+
+                                                        Moments
+
+N                                 82    Sum Weights                       82
+Mean                        8.779262    Sum Observations          719.899482
+Std Deviation               2.570286    Variance                    6.606370
+Skewness                    0.101098    Kurtosis                   -0.295048
+Uncorrected SS           6855.302149    Corrected SS              535.115992
+Coeff Variation            29.276789    Std Error Mean              0.283841
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      8.779262  Std Deviation   2.570286
+Median    9.101725  Variance        6.606370
+Mode      5.192494  Range          11.689698
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       3.361975
+1%           3.361975
+5%           4.687548
+10%          5.253588
+25% Q1       6.825624
+50% Median   9.101725
+75% Q3      10.189712
+90%         11.725238
+95%         13.593769
+99%         15.051674
+100% Max    15.051674
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+3.361975         4  13.593769        71
+3.448217         2  13.663758        61
+4.272659         3  13.674462        58
+4.641589         7  14.666724        50
+4.687548        41  15.051674        57
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.987083746  0.586931137
+Kolmogorov-Smirnov  0.067453254  0.825132054
+Anderson-Darling    0.341475537      0.15
+Cramer-von Mises    0.058624027  0.824024591
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  30.93025    Pr > |t|    <.0001
+                                    Sign           M        41    Pr >= |M|   <.0001
+                                    Signed Rank    S    1701.5    Pr >= |S|   <.0001
+
